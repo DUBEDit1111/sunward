@@ -6,15 +6,39 @@
     <atom:link href="https://dubedit1111.github.io/sunward/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Only good news. Each morning Sunward reads real newsrooms, keeps the stories where something got better, and says why in one line.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:10:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:09:36 GMT</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling</title>
-      <link>https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling/</link>
-      <guid isPermaLink="false">sunward-2facbc7b1b</guid>
-      <pubDate>Wed, 18 Nov 2026 14:00:45 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Antarctic blue whales have grown from 418 to about 4,000 since whaling ended, a recovery of 4.5 percent a year. Evidence: Proven at scale. Source: Good News Network.</description>
+      <title>A $40 HIV prevention shot is now arriving in countries across Africa</title>
+      <link>https://www.optimistdaily.com/2026/12/a-40-hiv-prevention-shot-is-now-arriving-in-countries-across-africa/</link>
+      <guid isPermaLink="false">sunward-b17ffe1aa4</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:05 GMT</pubDate>
+      <category>health</category>
+      <description>A twice-yearly HIV prevention shot is reaching Africa at about $40 a year, starting in Zambia. Evidence: Proven at scale. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>Yale scientists develop brain-computer interface that lets you play video games with your mind</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261128193140.htm</link>
+      <guid isPermaLink="false">sunward-5eb5fa27a8</guid>
+      <pubDate>Wed, 02 Dec 2026 11:57:59 GMT</pubDate>
+      <category>discovery</category>
+      <description>Yale researchers built a brain-computer interface that people learn to use in under an hour. Evidence: Early research. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>National Trust launches 'radical' river restoration</title>
+      <link>https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-9155c3833c</guid>
+      <pubDate>Wed, 02 Dec 2026 08:29:02 GMT</pubDate>
+      <category>planet</category>
+      <description>The National Trust is restoring a stretch of the River Cole on its Buscot and Coleshill estate. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
+    </item>
+    <item>
+      <title>Scientists grow potatoes in simulated Moon soil with remarkable results</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261201005903.htm</link>
+      <guid isPermaLink="false">sunward-0db703b010</guid>
+      <pubDate>Wed, 02 Dec 2026 03:25:23 GMT</pubDate>
+      <category>discovery</category>
+      <description>Potatoes grew in simulated Moon soil mixed with compost, a step toward farming on the Moon. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>New drug burns fat even on a diet packed with fat and sugar</title>
@@ -22,7 +46,7 @@
       <guid isPermaLink="false">sunward-ec9194669b</guid>
       <pubDate>Tue, 01 Dec 2026 12:56:20 GMT</pubDate>
       <category>health</category>
-      <description>An experimental drug kept mice lean and healthy on a high-fat, high-sugar diet by changing how cells use magnesium. Evidence: Early research. Source: ScienceDaily.</description>
+      <description>An experimental drug kept mice slim and healthy on a high-fat, high-sugar diet. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Heat Insurance Pays Workers to Stay Home When Temperatures Spike</title>
@@ -30,7 +54,7 @@
       <guid isPermaLink="false">sunward-aeba02dd9d</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:51 GMT</pubDate>
       <category>progress</category>
-      <description>Heat insurance in Gujarat pays outdoor workers to rest at home when temperatures spike, protecting income and health. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <description>Women farm workers in Gujarat get insurance payouts that let them stay home on dangerous heat days. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Chalk streams set to be restored as part of project</title>
@@ -38,7 +62,7 @@
       <guid isPermaLink="false">sunward-292db32b08</guid>
       <pubDate>Tue, 01 Dec 2026 06:22:38 GMT</pubDate>
       <category>planet</category>
-      <description>A city council is spending over £150,000 to restore its chalk streams, among the rarest river habitats. Evidence: Trial or pilot. How you can help: Join a local river clean-up or habitat volunteer day. Source: BBC Science &amp; Environment.</description>
+      <description>A city council is spending over £150,000 to restore rare chalk streams. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>A 700,000-woman trial will test AI breast cancer screening in the UK</title>
@@ -46,7 +70,7 @@
       <guid isPermaLink="false">sunward-fecf6edffa</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:24 GMT</pubDate>
       <category>health</category>
-      <description>Nearly 700,000 UK women will be invited into the largest trial yet of AI-assisted breast cancer screening. Evidence: Trial or pilot. How you can help: Go to your breast screening appointment when invited; early detection saves lives. Source: The Optimist Daily.</description>
+      <description>Nearly 700,000 UK women will join the largest trial yet of AI-assisted breast cancer screening. Evidence: Trial or pilot. How you can help: Go to your breast screening appointment when you are invited. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>Uber Drivers Are Flocking to EVs</title>
@@ -54,7 +78,7 @@
       <guid isPermaLink="false">sunward-f14e1cf415</guid>
       <pubDate>Mon, 30 Nov 2026 14:58:47 GMT</pubDate>
       <category>planet</category>
-      <description>Ride-hail drivers in the US are switching to electric cars in large numbers, cutting fuel costs and emissions. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
+      <description>US ride-hail drivers are switching to electric cars in growing numbers to cut fuel costs. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>600 years of collective happiness research points to one surprisingly simple secret</title>
@@ -62,7 +86,7 @@
       <guid isPermaLink="false">sunward-b59f535d29</guid>
       <pubDate>Mon, 30 Nov 2026 12:25:06 GMT</pubDate>
       <category>health</category>
-      <description>A review of centuries of happiness research finds strong relationships are among the surest paths to a good life. How you can help: Call or meet a friend this week; close relationships are a strong source of happiness. Source: ScienceDaily.</description>
+      <description>Happiness researchers name close relationships as one of the strongest roots of a good life. How you can help: Make time this week for a friend you have not seen in a while. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana</title>
@@ -70,15 +94,7 @@
       <guid isPermaLink="false">sunward-c628a95a93</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:54 GMT</pubDate>
       <category>people</category>
-      <description>Four women have become the first granted pwo in Hawaii, the master title of traditional ocean navigation. Source: The Guardian Environment.</description>
-    </item>
-    <item>
-      <title>Early humans collected strange stones 500,000 years ago. Scientists may know why</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</link>
-      <guid isPermaLink="false">sunward-a929230c38</guid>
-      <pubDate>Sun, 29 Nov 2026 13:37:04 GMT</pubDate>
-      <category>discovery</category>
-      <description>Early humans may have kept colourful stones and fossils as keepsakes 500,000 years ago, an early sense of beauty. Source: ScienceDaily.</description>
+      <description>Four women have become the first in Hawaii to be granted pwo as traditional master navigators. Source: The Guardian Environment.</description>
     </item>
     <item>
       <title>James Webb discovers a nearly pristine galaxy from 13 billion years ago</title>
@@ -86,15 +102,15 @@
       <guid isPermaLink="false">sunward-8c87d0cafd</guid>
       <pubDate>Sat, 28 Nov 2026 01:30:16 GMT</pubDate>
       <category>discovery</category>
-      <description>The Webb telescope found a near-pristine galaxy from 13 billion years ago that may carry traces of the first stars. Source: ScienceDaily.</description>
+      <description>Webb found a nearly untouched galaxy from 13 billion years ago that may carry traces of the first stars. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil</title>
       <link>https://www.sciencedaily.com/releases/2026/11/261126033501.htm</link>
       <guid isPermaLink="false">sunward-dcbee2fc29</guid>
       <pubDate>Fri, 27 Nov 2026 09:52:24 GMT</pubDate>
-      <category>progress</category>
-      <description>Virginia Tech chemists turned discarded PVC, one of the hardest plastics to recycle, into a high-grade engine oil base. Evidence: Early research. Source: ScienceDaily.</description>
+      <category>planet</category>
+      <description>Virginia Tech chemists turned hard-to-recycle PVC plastic into high-grade engine oil. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Making Peace With a Himalayan ‘Ghost’</title>
@@ -102,7 +118,7 @@
       <guid isPermaLink="false">sunward-d6f9d625c8</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:59 GMT</pubDate>
       <category>wildlife</category>
-      <description>Villagers in Ladakh are finding ways to live alongside snow leopards instead of treating them as a threat to herds. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <description>Herders in Ladakh are learning to live alongside snow leopards instead of treating them as enemies. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free</title>
@@ -110,7 +126,7 @@
       <guid isPermaLink="false">sunward-6a1283c91e</guid>
       <pubDate>Thu, 26 Nov 2026 14:00:54 GMT</pubDate>
       <category>health</category>
-      <description>A baby given weeks to live with aggressive brain cancer is now cancer-free, helped by a newly finished study. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>A baby given weeks to live with aggressive brain cancer is now cancer-free after a hospital's new treatment. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College</title>
@@ -118,7 +134,7 @@
       <guid isPermaLink="false">sunward-1fa4eaf200</guid>
       <pubDate>Thu, 26 Nov 2026 12:30:16 GMT</pubDate>
       <category>people</category>
-      <description>Texas volunteers farm donated land for free and use the harvest money to send local kids to college. How you can help: Offer a few volunteer hours to a local scholarship fund or community farm. Source: Good News Network.</description>
+      <description>Texas volunteers have farmed donated land for 15 years to pay for local students to go to college. How you can help: Give a few hours to a local volunteer project that funds student scholarships. Source: Good News Network.</description>
     </item>
     <item>
       <title>The Portlanders Turning Rescued Food Into Restaurant-Quality Meals</title>
@@ -126,7 +142,7 @@
       <guid isPermaLink="false">sunward-48a7ebe65e</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:37 GMT</pubDate>
       <category>people</category>
-      <description>Portland chefs turn rescued surplus food into restaurant-quality meals for people who need them. Evidence: Proven at scale. How you can help: Give surplus food from events or gardens to a local food rescue group. Source: Reasons to be Cheerful.</description>
+      <description>A Portland kitchen turns rescued surplus food into restaurant-quality meals for people in need. How you can help: Pass surplus food to a local food rescue group instead of throwing it away. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Scientists discover mysterious lakes more than a mile beneath the Red Sea</title>
@@ -134,7 +150,7 @@
       <guid isPermaLink="false">sunward-91374f1def</guid>
       <pubDate>Thu, 26 Nov 2026 02:42:37 GMT</pubDate>
       <category>discovery</category>
-      <description>Scientists found rare brine lakes more than a mile under the Red Sea that may hold clues to early oceans and life. Source: ScienceDaily.</description>
+      <description>Scientists found rare brine lakes a mile under the Red Sea that may hold clues to early oceans. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb</title>
@@ -142,7 +158,7 @@
       <guid isPermaLink="false">sunward-90994d418f</guid>
       <pubDate>Wed, 25 Nov 2026 16:30:05 GMT</pubDate>
       <category>discovery</category>
-      <description>Roman glass found in a nomad noble's tomb in Mongolia shows how far Silk Road trade reached. Source: Good News Network.</description>
+      <description>Archaeologists in Mongolia found Roman glass in a nomad noble's tomb, tracing how far Silk Road trade reached. Source: Good News Network.</description>
     </item>
     <item>
       <title>‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors</title>
@@ -150,7 +166,7 @@
       <guid isPermaLink="false">sunward-4a8025bbb1</guid>
       <pubDate>Wed, 25 Nov 2026 14:00:36 GMT</pubDate>
       <category>people</category>
-      <description>A Texas repair shop refurbishes donated cars and gives them free to neighbours who need a way to get around. How you can help: Donate a working car you no longer need to a local charity that refurbishes them. Source: Good News Network.</description>
+      <description>A Texas repair shop refurbishes donated cars and hands them free to neighbours who need one. How you can help: Donate a car you no longer need to a local charity that refurbishes vehicles. Source: Good News Network.</description>
     </item>
     <item>
       <title>Land Returned to Native American Ownership 400 Years After the First Thanksgiving</title>
@@ -158,7 +174,7 @@
       <guid isPermaLink="false">sunward-61f24b841a</guid>
       <pubDate>Wed, 25 Nov 2026 12:59:08 GMT</pubDate>
       <category>planet</category>
-      <description>126 acres of Cape Cod salt marsh have been handed back to Native American ownership after 400 years. Source: Good News Network.</description>
+      <description>About 126 acres of Cape Cod salt marsh have been returned to Native American ownership. Source: Good News Network.</description>
     </item>
     <item>
       <title>A space telescope hunting for dark matter just discovered something unexpected</title>
@@ -166,7 +182,15 @@
       <guid isPermaLink="false">sunward-8f5e714b16</guid>
       <pubDate>Wed, 25 Nov 2026 10:35:04 GMT</pubDate>
       <category>discovery</category>
-      <description>ESA's Euclid telescope, built to study dark matter, spotted its first previously unknown comet. Source: ScienceDaily.</description>
+      <description>ESA's Euclid telescope found its first new comet while mapping distant galaxies. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>Physicists trap antimatter in a breakthrough that could explain why the universe exists</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261124055849.htm</link>
+      <guid isPermaLink="false">sunward-16dfb72df1</guid>
+      <pubDate>Wed, 25 Nov 2026 10:06:22 GMT</pubDate>
+      <category>discovery</category>
+      <description>Physicists held a single positron near absolute zero in a wall-free trap, opening new antimatter tests. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Miki Kawamura: a 19-year-old’s peace network brings ice cream to a Nobel summit</title>
@@ -174,7 +198,7 @@
       <guid isPermaLink="false">sunward-ed45800a3c</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:23 GMT</pubDate>
       <category>people</category>
-      <description>A 19-year-old's youth peace network brought ice cream and conversation to the World Summit of Nobel Peace Laureates. Source: The Optimist Daily.</description>
+      <description>A 19-year-old's youth peace network served ice cream at the World Summit of Nobel Peace Laureates. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes</title>
@@ -182,7 +206,7 @@
       <guid isPermaLink="false">sunward-bf27f4f07c</guid>
       <pubDate>Tue, 24 Nov 2026 20:29:57 GMT</pubDate>
       <category>health</category>
-      <description>Releasing Wolbachia mosquitoes cut viral infections among Brazilian schoolchildren by 68 percent. Evidence: Proven at scale. Source: Good News Network.</description>
+      <description>Releasing Wolbachia mosquitoes in Brazil cut viral infections among schoolchildren by 68%. Evidence: Proven at scale. Source: Good News Network.</description>
     </item>
     <item>
       <title>Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)</title>
@@ -190,7 +214,7 @@
       <guid isPermaLink="false">sunward-598bf6124f</guid>
       <pubDate>Tue, 24 Nov 2026 16:30:36 GMT</pubDate>
       <category>wildlife</category>
-      <description>A retired Canadian teacher turns scrapped guitars and other instruments into feeders for his neighbourhood birds. How you can help: Put out a feeder with seed for garden birds this winter and keep it topped up. Source: Good News Network.</description>
+      <description>A retired Canadian teacher turns scrapped musical instruments into free bird feeders. How you can help: Put out a feeder with seed or suet for garden birds this winter. Source: Good News Network.</description>
     </item>
     <item>
       <title>A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday</title>
@@ -198,7 +222,7 @@
       <guid isPermaLink="false">sunward-14cde24b98</guid>
       <pubDate>Tue, 24 Nov 2026 12:52:48 GMT</pubDate>
       <category>people</category>
-      <description>A boy's promise to his mother grew into Thanksgiving Heroes, which will feed 3,600 families in Utah this year. How you can help: Volunteer with a local food bank to help pack or deliver holiday meals. Source: Good News Network.</description>
+      <description>A boy's promise to his mother grew into a project feeding 3,600 Utah families this holiday. How you can help: Volunteer a shift at a local food bank or holiday meal drive. Source: Good News Network.</description>
     </item>
     <item>
       <title>Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School</title>
@@ -206,15 +230,7 @@
       <guid isPermaLink="false">sunward-ef286f6a21</guid>
       <pubDate>Tue, 24 Nov 2026 12:30:30 GMT</pubDate>
       <category>people</category>
-      <description>A school in Micronesia accepts coconuts instead of fees, so every island family can afford to send children. Source: Good News Network.</description>
-    </item>
-    <item>
-      <title>Why a Viagra-like blood flow drug may open a new front against Alzheimer’s</title>
-      <link>https://www.optimistdaily.com/2026/11/why-a-viagra-like-blood-flow-drug-may-open-a-new-front-against-alzheimers/</link>
-      <guid isPermaLink="false">sunward-ada8a40a62</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:36 GMT</pubDate>
-      <category>health</category>
-      <description>A once-daily tablet slowed memory decline by 31 percent over a year in people with early Alzheimer's in a trial. Evidence: Trial or pilot. Source: The Optimist Daily.</description>
+      <description>A school in Micronesia takes coconuts as tuition so every island family can afford it. Source: Good News Network.</description>
     </item>
     <item>
       <title>33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One</title>
@@ -222,7 +238,7 @@
       <guid isPermaLink="false">sunward-ecabf50d36</guid>
       <pubDate>Mon, 23 Nov 2026 22:00:41 GMT</pubDate>
       <category>people</category>
-      <description>A veteran's son is tracking down 33 schoolchildren whose 1967 letters meant so much to his wounded father. How you can help: Write a letter to a veteran or someone in hospital; small notes can matter for years. Source: Good News Network.</description>
+      <description>A veteran's son is finding the 33 Massachusetts pupils whose 1967 letters helped his father recover. How you can help: Write a card to someone in hospital or a care home near you. Source: Good News Network.</description>
     </item>
     <item>
       <title>Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’</title>
@@ -230,7 +246,7 @@
       <guid isPermaLink="false">sunward-72140dabaa</guid>
       <pubDate>Mon, 23 Nov 2026 18:00:29 GMT</pubDate>
       <category>people</category>
-      <description>An Arizona grandfather found a missing toddler alone in the cold desert at night and brought her home safe. How you can help: Join a local search-and-rescue volunteer team if one serves your area. Source: Good News Network.</description>
+      <description>An Arizona volunteer found a missing toddler alive in the desert at night and brought her home. How you can help: Ask your local search-and-rescue team whether they train new volunteers. Source: Good News Network.</description>
     </item>
     <item>
       <title>One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska</title>
@@ -238,7 +254,7 @@
       <guid isPermaLink="false">sunward-674c22b210</guid>
       <pubDate>Mon, 23 Nov 2026 16:04:07 GMT</pubDate>
       <category>wildlife</category>
-      <description>A stretch of Alaska's Bering Sea coast that shelters up to 200,000 Pacific walrus is now protected for good. Evidence: Now policy. Source: Good News Network.</description>
+      <description>A Bering Sea coastline in Alaska that shelters 200,000 walrus has been protected for good. Evidence: Now policy. Source: Good News Network.</description>
     </item>
     <item>
       <title>The City That Kicked Out Cars Before It Was Cool</title>
@@ -246,7 +262,7 @@
       <guid isPermaLink="false">sunward-a7edbc88b6</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:33 GMT</pubDate>
       <category>progress</category>
-      <description>Pontevedra in Spain pushed cars out of its centre years ago, and even its taxi drivers now back the quieter streets. Evidence: Proven at scale. How you can help: Walk or cycle one short trip a week that you would usually drive. Source: Reasons to be Cheerful.</description>
+      <description>Pontevedra in Spain cleared cars from its centre years ago, and even its taxi drivers now back it. Evidence: Proven at scale. How you can help: Walk or cycle one short trip this week that you would usually drive. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder</title>
@@ -254,7 +270,7 @@
       <guid isPermaLink="false">sunward-317807a9c8</guid>
       <pubDate>Mon, 23 Nov 2026 01:55:12 GMT</pubDate>
       <category>health</category>
-      <description>A new thumb joint implant, like a small hip replacement, is restoring hand use for people with severe arthritis. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>A new thumb joint implant is restoring hand movement for people with severe arthritis. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved</title>
@@ -262,15 +278,7 @@
       <guid isPermaLink="false">sunward-b75600cf96</guid>
       <pubDate>Sun, 22 Nov 2026 14:58:57 GMT</pubDate>
       <category>health</category>
-      <description>An approved drug may cure high blood pressure caused by excess hormone, treating its root cause in a new study. Evidence: Trial or pilot. How you can help: Ask your doctor about a hormone test if your blood pressure stays high despite treatment. Source: Good News Network.</description>
-    </item>
-    <item>
-      <title>After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261120075547.htm</link>
-      <guid isPermaLink="false">sunward-4c9896fc58</guid>
-      <pubDate>Sat, 21 Nov 2026 02:11:14 GMT</pubDate>
-      <category>discovery</category>
-      <description>An X-ray telescope bound for Mercury took its first observations after eight years in space and works better than hoped. Source: ScienceDaily.</description>
+      <description>A study found an approved drug can treat the hormone cause behind some high blood pressure. Evidence: Trial or pilot. How you can help: Ask for a blood pressure check at your next pharmacy or doctor visit. Source: Good News Network.</description>
     </item>
     <item>
       <title>NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it</title>
@@ -278,7 +286,7 @@
       <guid isPermaLink="false">sunward-a6f299bb7e</guid>
       <pubDate>Fri, 20 Nov 2026 12:55:54 GMT</pubDate>
       <category>discovery</category>
-      <description>Nearly 50 years after launch, Voyager 1 is so far out that its signals now take a full day to reach Earth. Source: ScienceDaily.</description>
+      <description>Voyager 1, launched nearly 50 years ago, is now so far away its signals take a full day to reach us. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise</title>
@@ -286,7 +294,7 @@
       <guid isPermaLink="false">sunward-05a850496b</guid>
       <pubDate>Fri, 20 Nov 2026 08:00:05 GMT</pubDate>
       <category>progress</category>
-      <description>A small Montreal park plays ocean sounds to soften traffic noise and make the green space calmer to sit in. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <description>A Montreal pocket park plays ocean sounds to soften the traffic noise around it. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Race to replant five South African baobabs after export blocked</title>
@@ -294,7 +302,7 @@
       <guid isPermaLink="false">sunward-f134fe4f94</guid>
       <pubDate>Thu, 19 Nov 2026 11:03:24 GMT</pubDate>
       <category>planet</category>
-      <description>Five centuries-old baobabs had their export blocked and are now being replanted in South Africa. Source: The Guardian Environment.</description>
+      <description>South Africa stopped five centuries-old baobabs being exported and is replanting them. Source: The Guardian Environment.</description>
     </item>
     <item>
       <title>The Waterless, Hyper-Efficient Machines That Clean Clothes With Carbon Dioxide</title>
@@ -302,7 +310,15 @@
       <guid isPermaLink="false">sunward-4b6758f48f</guid>
       <pubDate>Thu, 19 Nov 2026 08:00:13 GMT</pubDate>
       <category>planet</category>
-      <description>New machines clean clothes with recycled carbon dioxide instead of water, cutting water and energy use. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <description>New laundry machines clean clothes with recycled carbon dioxide and no water. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+    </item>
+    <item>
+      <title>SpaceX successfully catches top of huge Starship rocket for first time</title>
+      <link>https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-713a48e07b</guid>
+      <pubDate>Sat, 14 Nov 2026 22:15:52 GMT</pubDate>
+      <category>discovery</category>
+      <description>SpaceX caught the upper stage of its Starship rocket for the first time, a step toward reuse. Source: BBC Science &amp; Environment.</description>
     </item>
   </channel>
 </rss>
