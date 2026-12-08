@@ -6,15 +6,63 @@
     <atom:link href="https://dubedit1111.github.io/sunward/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Only good news. Each morning Sunward reads real newsrooms, keeps the stories where something got better, and says why in one line.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:09:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:09:45 GMT</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>A $40 HIV prevention shot is now arriving in countries across Africa</title>
-      <link>https://www.optimistdaily.com/2026/12/a-40-hiv-prevention-shot-is-now-arriving-in-countries-across-africa/</link>
-      <guid isPermaLink="false">sunward-b17ffe1aa4</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:05 GMT</pubDate>
+      <title>World’s largest wildlife crossing opens over LA freeway</title>
+      <link>https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/</link>
+      <guid isPermaLink="false">sunward-e7e495e6f4</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:11 GMT</pubDate>
+      <category>wildlife</category>
+      <description>The world's largest wildlife crossing now spans 10 lanes of LA freeway, and animals used it before it opened. Evidence: Proven at scale. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>Saturn’s icy moon may be making alien life easier to find</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261207182459.htm</link>
+      <guid isPermaLink="false">sunward-a828fe881e</guid>
+      <pubDate>Tue, 08 Dec 2026 13:42:23 GMT</pubDate>
+      <category>discovery</category>
+      <description>Freezing spray from Enceladus may sort its ocean chemistry in a way that makes signs of life easier to spot. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>Your brain has a hidden filter that helps decide which memories to keep</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202080920.htm</link>
+      <guid isPermaLink="false">sunward-ab9ae51182</guid>
+      <pubDate>Tue, 08 Dec 2026 13:25:08 GMT</pubDate>
+      <category>discovery</category>
+      <description>The brain's amygdala acts as a filter that helps choose which memories to keep. Evidence: Early research. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>Scientists discover the body’s hidden “off switch” for inflammation</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202040707.htm</link>
+      <guid isPermaLink="false">sunward-0b9a30db31</guid>
+      <pubDate>Tue, 08 Dec 2026 11:16:57 GMT</pubDate>
       <category>health</category>
-      <description>A twice-yearly HIV prevention shot costing $28,000 in the US is reaching Zambia for about $40. Evidence: Proven at scale. How you can help: Get tested for HIV; many clinics offer free, confidential tests. Source: The Optimist Daily.</description>
+      <description>UCL scientists found a natural switch the body uses to end inflammation, a lead for gentler treatments. Evidence: Early research. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>Scientists discover how to destroy nearly indestructible “forever chemicals”</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261207182504.htm</link>
+      <guid isPermaLink="false">sunward-f20750b616</guid>
+      <pubDate>Tue, 08 Dec 2026 03:20:21 GMT</pubDate>
+      <category>planet</category>
+      <description>A palladium and hydrogen method broke down over 90% of six tested forever chemicals. Evidence: Early research. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>Same-sex marriage in Japan gets its first court recognition</title>
+      <link>https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/</link>
+      <guid isPermaLink="false">sunward-ae6a01c7a8</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:12 GMT</pubDate>
+      <category>people</category>
+      <description>A Japanese court ordered a city to register two women married abroad, a first for Japan. Evidence: Now policy. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>Nasa publishes first images of the Universe from new space telescope</title>
+      <link>https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-a25e294a98</guid>
+      <pubDate>Mon, 07 Dec 2026 21:42:06 GMT</pubDate>
+      <category>discovery</category>
+      <description>NASA's new Nancy Grace Roman telescope has sent back its first images of the universe. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Otters returning to Welsh rivers after 50 years</title>
@@ -22,7 +70,7 @@
       <guid isPermaLink="false">sunward-12970d609b</guid>
       <pubDate>Mon, 07 Dec 2026 10:51:08 GMT</pubDate>
       <category>wildlife</category>
-      <description>Otters are back in Welsh rivers after 50 years, helped by legal protection and cleaner water. Evidence: Proven at scale. How you can help: Join a river clean-up day or pick up litter along your local riverbank. Source: BBC Science &amp; Environment.</description>
+      <description>Otters are back in Welsh rivers after 50 years, helped by cleaner water and legal protection. Evidence: Proven at scale. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Uzbekistan Is Writing a New Chapter for Young Readers</title>
@@ -30,31 +78,15 @@
       <guid isPermaLink="false">sunward-c8d750af14</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:40 GMT</pubDate>
       <category>people</category>
-      <description>Young people in Uzbekistan are translating great books so readers can enjoy them in their own language. How you can help: Donate books in good condition to a local library or school. Source: Reasons to be Cheerful.</description>
-    </item>
-    <item>
-      <title>World’s largest wildlife crossing opens over LA freeway</title>
-      <link>https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/</link>
-      <guid isPermaLink="false">sunward-e7e495e6f4</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:11 GMT</pubDate>
-      <category>wildlife</category>
-      <description>The world's largest wildlife crossing now spans ten lanes of LA's Highway 101, and animals already use it. Evidence: Proven at scale. How you can help: Slow down near open land at dawn and dusk, when wildlife is most likely to cross. Source: The Optimist Daily.</description>
-    </item>
-    <item>
-      <title>These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon</link>
-      <guid isPermaLink="false">sunward-bf683a8fa4</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:57 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Ecologists are building river resting spots to help salmon return to California's Sacramento River. Evidence: Trial or pilot. Source: The Guardian Environment.</description>
+      <description>A young Uzbek is translating major books into Uzbek so students can read them in their own language. How you can help: Give books you have finished to a library or school near you. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Meet the goats soft-launching Scottish-grown cashmere</title>
       <link>https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">sunward-11ccfd8302</guid>
       <pubDate>Sun, 06 Dec 2026 08:02:46 GMT</pubDate>
-      <category>progress</category>
-      <description>A goat herd on an Angus farm is bringing Scottish-grown cashmere back to life. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
+      <category>planet</category>
+      <description>A goat herd in Angus is bringing Scottish-grown cashmere back. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Just 20 minutes of exercise may match a key brain benefit of sleep</title>
@@ -62,15 +94,15 @@
       <guid isPermaLink="false">sunward-eff467f01c</guid>
       <pubDate>Sun, 06 Dec 2026 04:19:35 GMT</pubDate>
       <category>health</category>
-      <description>Twenty minutes of exercise protected memory after a sleepless night about as well as a 90-minute nap. Evidence: Early research. How you can help: After a poor night's sleep, try a 20-minute walk or workout before a demanding task. Source: ScienceDaily.</description>
+      <description>Twenty minutes of exercise protected memory after a sleepless night about as well as a long nap. Evidence: Early research. How you can help: After a short night, take a brisk 20-minute walk before a demanding task. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Nuclear fusion breakthrough could help unlock the power of the Sun on Earth</title>
       <link>https://www.sciencedaily.com/releases/2026/12/261202080914.htm</link>
       <guid isPermaLink="false">sunward-eccf8e8752</guid>
       <pubDate>Sat, 05 Dec 2026 21:29:51 GMT</pubDate>
-      <category>discovery</category>
-      <description>A new EPFL theory may help keep fusion plasma stable, an old barrier to clean fusion power. Evidence: Early research. Source: ScienceDaily.</description>
+      <category>progress</category>
+      <description>EPFL physicists have a new theory for keeping fusion plasma stable, a long-standing obstacle. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Scientists finally crack the secret code of a 400-year-old shipwreck lock</title>
@@ -86,15 +118,7 @@
       <guid isPermaLink="false">sunward-de161bbb17</guid>
       <pubDate>Sat, 05 Dec 2026 05:21:30 GMT</pubDate>
       <category>discovery</category>
-      <description>Two finely carved 40,000-year-old ivory birds were found in a German cave, named find of the year. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>Scientists discover a hidden rule of chemistry that could make fuel cells cheaper</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075031.htm</link>
-      <guid isPermaLink="false">sunward-059297f77e</guid>
-      <pubDate>Fri, 04 Dec 2026 23:09:11 GMT</pubDate>
-      <category>discovery</category>
-      <description>A newly found chemistry rule could help design cheaper catalysts for fuel cells. Evidence: Early research. Source: ScienceDaily.</description>
+      <description>Two 40,000-year-old ivory bird carvings, each two centimetres long, were found in a German cave. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Scientists discover fish from the 1800s still swimming in an American river</title>
@@ -102,15 +126,7 @@
       <guid isPermaLink="false">sunward-6321bf4050</guid>
       <pubDate>Fri, 04 Dec 2026 17:53:21 GMT</pubDate>
       <category>wildlife</category>
-      <description>Blue suckers in Montana's Missouri River can live over 130 years; some hatched in the 1800s. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>Scientists uncover a hidden link between breathing, brainwaves, and memory</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075029.htm</link>
-      <guid isPermaLink="false">sunward-e186c4d9e0</guid>
-      <pubDate>Fri, 04 Dec 2026 16:48:15 GMT</pubDate>
-      <category>discovery</category>
-      <description>The brain tracks the shape of each breath, and those rhythms show up in memory and emotion signals. Evidence: Early research. Source: ScienceDaily.</description>
+      <description>Some blue suckers in Montana's Missouri River are over 130 years old, still swimming since the 1800s. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Dolphin sightings hit record levels off west coast of Scotland</title>
@@ -118,7 +134,7 @@
       <guid isPermaLink="false">sunward-9660604ff9</guid>
       <pubDate>Fri, 04 Dec 2026 11:36:23 GMT</pubDate>
       <category>wildlife</category>
-      <description>Dolphin sightings off Scotland's west coast have reached record levels. How you can help: Report dolphin and whale sightings to a local wildlife recording scheme. Source: BBC Science &amp; Environment.</description>
+      <description>Dolphin sightings off Scotland's west coast reached record levels this year. How you can help: Log any whale or dolphin you spot with a local sightings scheme. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Scientists discover a hidden bone-building switch that could fight osteoporosis</title>
@@ -126,7 +142,7 @@
       <guid isPermaLink="false">sunward-81bc99e15c</guid>
       <pubDate>Fri, 04 Dec 2026 07:36:17 GMT</pubDate>
       <category>health</category>
-      <description>Scientists found a molecular switch that builds bone and slows its loss, a new lead for osteoporosis. Evidence: Early research. Source: ScienceDaily.</description>
+      <description>A molecular switch that builds bone and slows its loss could lead to new osteoporosis treatments. Evidence: Early research. How you can help: Keep bones strong with regular weight-bearing walks and enough calcium. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Two gorillas form an ingenious “living ladder” to outsmart an electric fence</title>
@@ -134,7 +150,7 @@
       <guid isPermaLink="false">sunward-dd9ae9171b</guid>
       <pubDate>Fri, 04 Dec 2026 04:21:49 GMT</pubDate>
       <category>wildlife</category>
-      <description>Two female gorillas take turns as a living ladder to reach food neither could get alone. Source: ScienceDaily.</description>
+      <description>Two gorillas take turns forming a living ladder to reach food neither can get alone. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>How dogs process human speech: consonants first, just like us</title>
@@ -142,7 +158,7 @@
       <guid isPermaLink="false">sunward-bcee569cec</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:14 GMT</pubDate>
       <category>discovery</category>
-      <description>Dogs pick out consonants first when they hear us talk, much as people do. Source: The Optimist Daily.</description>
+      <description>Dogs pick out consonants first when they hear speech, much as people do. Evidence: Early research. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>An off-the-shelf cancer vaccine extended survival in leukemia patients</title>
@@ -150,7 +166,7 @@
       <guid isPermaLink="false">sunward-ad03286254</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:14 GMT</pubDate>
       <category>health</category>
-      <description>An off-the-shelf vaccine helped leukemia patients live a median 24 months, against 14.7 on other care. Evidence: Trial or pilot. Source: The Optimist Daily.</description>
+      <description>An off-the-shelf vaccine helped people with acute myeloid leukemia live 24 months instead of 15. Evidence: Trial or pilot. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>The project mapping out NI's coastlines for future generations</title>
@@ -158,7 +174,7 @@
       <guid isPermaLink="false">sunward-8c60eb3abe</guid>
       <pubDate>Thu, 03 Dec 2026 15:32:30 GMT</pubDate>
       <category>planet</category>
-      <description>A new project is mapping Northern Ireland's coastline so it can be protected as seas rise. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
+      <description>Northern Ireland is mapping its whole coastline so towns can plan how to protect it. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>How Seahorses Came Home to the Gulf of Naples</title>
@@ -166,7 +182,7 @@
       <guid isPermaLink="false">sunward-5e8b62c29a</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:37 GMT</pubDate>
       <category>wildlife</category>
-      <description>Seahorses have returned to a marine protected area in the Gulf of Naples after years away. Evidence: Proven at scale. How you can help: Never touch or lift seahorses or other sea life when snorkelling or diving. Source: Reasons to be Cheerful.</description>
+      <description>Seahorses have returned to a protected marine park in the Gulf of Naples. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Galileo may have built a remarkable telescope that history forgot</title>
@@ -190,39 +206,23 @@
       <guid isPermaLink="false">sunward-764849cb13</guid>
       <pubDate>Wed, 02 Dec 2026 12:40:02 GMT</pubDate>
       <category>discovery</category>
-      <description>Europa Clipper swings past Earth to gain speed for its trip to Jupiter's ocean moon. Source: ScienceDaily.</description>
+      <description>Europa Clipper swings past Earth on its way to Jupiter's ocean moon, saving fuel. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Yale scientists develop brain-computer interface that lets you play video games with your mind</title>
       <link>https://www.sciencedaily.com/releases/2026/11/261128193140.htm</link>
       <guid isPermaLink="false">sunward-5eb5fa27a8</guid>
       <pubDate>Wed, 02 Dec 2026 11:57:59 GMT</pubDate>
-      <category>health</category>
-      <description>A Yale brain-computer interface lets people control games with their minds after under an hour of training. Evidence: Early research. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>Scientists grow potatoes in simulated Moon soil with remarkable results</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261201005903.htm</link>
-      <guid isPermaLink="false">sunward-0db703b010</guid>
-      <pubDate>Wed, 02 Dec 2026 03:25:23 GMT</pubDate>
-      <category>discovery</category>
-      <description>Potatoes grew in simulated Moon soil mixed with worm compost, a step toward food for astronauts. Evidence: Early research. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>New drug burns fat even on a diet packed with fat and sugar</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130230713.htm</link>
-      <guid isPermaLink="false">sunward-ec9194669b</guid>
-      <pubDate>Tue, 01 Dec 2026 12:56:20 GMT</pubDate>
-      <category>health</category>
-      <description>An experimental drug kept mice slim and healthy on a high-fat, high-sugar diet. Evidence: Early research. Source: ScienceDaily.</description>
+      <category>progress</category>
+      <description>A Yale brain-computer interface let people play video games by thought after under an hour of training. Evidence: Trial or pilot. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Heat Insurance Pays Workers to Stay Home When Temperatures Spike</title>
       <link>https://reasonstobecheerful.world/heat-insurance-india-workers/</link>
       <guid isPermaLink="false">sunward-aeba02dd9d</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:51 GMT</pubDate>
-      <category>people</category>
-      <description>Heat insurance in Gujarat pays outdoor workers to stay home on dangerously hot days. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <category>progress</category>
+      <description>Heat insurance in Gujarat pays farm workers to stay home on dangerously hot days. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Uber Drivers Are Flocking to EVs</title>
@@ -230,7 +230,7 @@
       <guid isPermaLink="false">sunward-f14e1cf415</guid>
       <pubDate>Mon, 30 Nov 2026 14:58:47 GMT</pubDate>
       <category>planet</category>
-      <description>More US ride-hail drivers are switching to electric cars, cutting fuel costs and tailpipe pollution. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
+      <description>Ride-hail drivers in the US are switching to electric cars in growing numbers. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana</title>
@@ -238,7 +238,7 @@
       <guid isPermaLink="false">sunward-c628a95a93</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:54 GMT</pubDate>
       <category>people</category>
-      <description>Four women have become the first Hawaiian women named master traditional navigators. Source: The Guardian Environment.</description>
+      <description>Four women became the first in Hawaii to earn the sacred title of traditional ocean navigator. Source: The Guardian Environment.</description>
     </item>
     <item>
       <title>Making Peace With a Himalayan ‘Ghost’</title>
@@ -246,7 +246,7 @@
       <guid isPermaLink="false">sunward-d6f9d625c8</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:59 GMT</pubDate>
       <category>wildlife</category>
-      <description>Herders in Ladakh are finding ways to live alongside snow leopards rather than fear them. Source: Reasons to be Cheerful.</description>
+      <description>Herders in Ladakh are finding ways to live alongside snow leopards rather than fight them. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free</title>
@@ -254,7 +254,7 @@
       <guid isPermaLink="false">sunward-6a1283c91e</guid>
       <pubDate>Thu, 26 Nov 2026 14:00:54 GMT</pubDate>
       <category>health</category>
-      <description>A baby given weeks to live with aggressive brain cancer is now cancer-free after a new hospital treatment study. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>A baby given weeks to live is now free of brain cancer after a hospital matched her to a newly finished trial. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College</title>
@@ -262,7 +262,7 @@
       <guid isPermaLink="false">sunward-1fa4eaf200</guid>
       <pubDate>Thu, 26 Nov 2026 12:30:16 GMT</pubDate>
       <category>people</category>
-      <description>Texans farm land for free each year so the harvest can pay for local students to go to college. How you can help: Offer a few hours to a local scholarship or community fundraiser this season. Source: Good News Network.</description>
+      <description>Texans farm donated land for free each year and use the harvest money to send local students to college. How you can help: Offer a few volunteer hours to a local scholarship fund or school charity. Source: Good News Network.</description>
     </item>
     <item>
       <title>The Portlanders Turning Rescued Food Into Restaurant-Quality Meals</title>
@@ -270,7 +270,7 @@
       <guid isPermaLink="false">sunward-48a7ebe65e</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:37 GMT</pubDate>
       <category>people</category>
-      <description>Portland chefs turn rescued surplus food into restaurant-quality meals for people who need them. Evidence: Proven at scale. How you can help: Ask local grocers and cafes whether they pass surplus food to a rescue group. Source: Reasons to be Cheerful.</description>
+      <description>Portland cooks turn rescued surplus food into restaurant-quality meals for people in need. Evidence: Proven at scale. How you can help: Volunteer with a food rescue group that collects surplus food from shops and restaurants. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb</title>
@@ -286,15 +286,15 @@
       <guid isPermaLink="false">sunward-4a8025bbb1</guid>
       <pubDate>Wed, 25 Nov 2026 14:00:36 GMT</pubDate>
       <category>people</category>
-      <description>A Texas repair shop refurbishes donated cars and hands the keys to neighbours who need them. How you can help: Ask a local repair shop or charity whether they take donated cars for families in need. Source: Good News Network.</description>
+      <description>A Texas repair shop that refurbished one donated car a year now gives many away to neighbours in need. How you can help: Donate a car you no longer need to a charity or garage that refurbishes them. Source: Good News Network.</description>
     </item>
     <item>
       <title>Land Returned to Native American Ownership 400 Years After the First Thanksgiving</title>
       <link>https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/</link>
       <guid isPermaLink="false">sunward-61f24b841a</guid>
       <pubDate>Wed, 25 Nov 2026 12:59:08 GMT</pubDate>
-      <category>progress</category>
-      <description>About 126 acres of Cape Cod salt marsh and land have been returned to Native American ownership. Source: Good News Network.</description>
+      <category>planet</category>
+      <description>About 126 acres of Cape Cod salt marsh have been returned to Indigenous ownership. Evidence: Proven at scale. Source: Good News Network.</description>
     </item>
     <item>
       <title>Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes</title>
@@ -302,15 +302,15 @@
       <guid isPermaLink="false">sunward-bf27f4f07c</guid>
       <pubDate>Tue, 24 Nov 2026 20:29:57 GMT</pubDate>
       <category>health</category>
-      <description>Releasing Wolbachia-carrying mosquitoes cut viral infections among Brazilian schoolchildren by 68 percent. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>Releasing Wolbachia mosquitoes in Brazil cut mosquito-borne infections among schoolchildren by 68%. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)</title>
       <link>https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/</link>
       <guid isPermaLink="false">sunward-598bf6124f</guid>
       <pubDate>Tue, 24 Nov 2026 16:30:36 GMT</pubDate>
-      <category>wildlife</category>
-      <description>A retired teacher in Canada turns old musical instruments into bird feeders for his neighbourhood birds. How you can help: Put out seed or a feeder this winter and clean it every couple of weeks. Source: Good News Network.</description>
+      <category>people</category>
+      <description>A retired teacher in Canada turns broken guitars and other instruments into bird feeders. How you can help: Put out a feeder with seed this winter and keep it topped up. Source: Good News Network.</description>
     </item>
     <item>
       <title>A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday</title>
@@ -318,7 +318,7 @@
       <guid isPermaLink="false">sunward-14cde24b98</guid>
       <pubDate>Tue, 24 Nov 2026 12:52:48 GMT</pubDate>
       <category>people</category>
-      <description>A boy's promise to his mother grew into a drive that will bring holiday meals to 3,600 Utah families. How you can help: Volunteer at or give to a local food bank holiday meal drive. Source: Good News Network.</description>
+      <description>A boy's promise to his mother grew into a drive that will feed 3,600 Utah families this holiday. How you can help: Volunteer with a local group delivering holiday meals to families in need. Source: Good News Network.</description>
     </item>
     <item>
       <title>Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School</title>
@@ -326,7 +326,7 @@
       <guid isPermaLink="false">sunward-ef286f6a21</guid>
       <pubDate>Tue, 24 Nov 2026 12:30:30 GMT</pubDate>
       <category>people</category>
-      <description>A school in Micronesia accepts coconuts as tuition so every island family can afford to send children. Source: Good News Network.</description>
+      <description>A school in Micronesia accepts coconuts as tuition so every family on the island can afford it. Source: Good News Network.</description>
     </item>
     <item>
       <title>33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One</title>
@@ -334,7 +334,7 @@
       <guid isPermaLink="false">sunward-ecabf50d36</guid>
       <pubDate>Mon, 23 Nov 2026 22:00:41 GMT</pubDate>
       <category>people</category>
-      <description>A veteran's son is tracking down 33 children whose 1967 letters helped his father recover, to thank them. How you can help: Write a short note of thanks to someone whose kindness once helped you. Source: Good News Network.</description>
+      <description>A veteran's son is tracking down the 33 children whose 1967 letters helped his wounded father. How you can help: Write a short letter to a veteran or someone in hospital. Source: Good News Network.</description>
     </item>
     <item>
       <title>Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’</title>
@@ -342,7 +342,7 @@
       <guid isPermaLink="false">sunward-72140dabaa</guid>
       <pubDate>Mon, 23 Nov 2026 18:00:29 GMT</pubDate>
       <category>people</category>
-      <description>An Arizona grandfather found a missing toddler alone in the desert at night and brought her home safe. How you can help: Join a local search-and-rescue volunteer team if you have time to train. Source: Good News Network.</description>
+      <description>A volunteer searcher found a lost toddler in the Arizona desert during a cold night. How you can help: Join or support a local search and rescue volunteer team. Source: Good News Network.</description>
     </item>
     <item>
       <title>One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska</title>
@@ -350,7 +350,7 @@
       <guid isPermaLink="false">sunward-674c22b210</guid>
       <pubDate>Mon, 23 Nov 2026 16:04:07 GMT</pubDate>
       <category>wildlife</category>
-      <description>A stretch of Alaska's Bering Sea coast that shelters 200,000 Pacific walrus is now protected for good. Evidence: Now policy. Source: Good News Network.</description>
+      <description>A Bering Sea coastline that shelters up to 200,000 Pacific walrus is now protected for good. Evidence: Now policy. Source: Good News Network.</description>
     </item>
     <item>
       <title>The City That Kicked Out Cars Before It Was Cool</title>
@@ -358,7 +358,7 @@
       <guid isPermaLink="false">sunward-a7edbc88b6</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:33 GMT</pubDate>
       <category>progress</category>
-      <description>Pontevedra cleared cars from its centre years ago, and residents now enjoy calmer, safer streets. Evidence: Proven at scale. How you can help: Walk or cycle one regular short trip this week instead of driving. Source: Reasons to be Cheerful.</description>
+      <description>Pontevedra cleared cars from its centre years ago and its streets have stayed calmer and safer. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder</title>
@@ -366,7 +366,7 @@
       <guid isPermaLink="false">sunward-317807a9c8</guid>
       <pubDate>Mon, 23 Nov 2026 01:55:12 GMT</pubDate>
       <category>health</category>
-      <description>A new thumb joint implant is restoring grip and movement for people with severe thumb arthritis. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>A new thumb joint replacement restores grip for people with severe arthritis, much like a new hip. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved</title>
@@ -374,7 +374,7 @@
       <guid isPermaLink="false">sunward-b75600cf96</guid>
       <pubDate>Sun, 22 Nov 2026 14:58:57 GMT</pubDate>
       <category>health</category>
-      <description>An approved drug may cure high blood pressure caused by a hormone problem, rather than only control it. Evidence: Trial or pilot. How you can help: Ask your doctor about a hormone test if your blood pressure stays high on medication. Source: Good News Network.</description>
+      <description>An approved drug may cure high blood pressure caused by an overactive adrenal hormone. Evidence: Trial or pilot. How you can help: If your blood pressure stays high on medication, ask your doctor about a hormone check. Source: Good News Network.</description>
     </item>
     <item>
       <title>SpaceX successfully catches top of huge Starship rocket for first time</title>
@@ -382,7 +382,7 @@
       <guid isPermaLink="false">sunward-713a48e07b</guid>
       <pubDate>Sat, 14 Nov 2026 22:15:52 GMT</pubDate>
       <category>progress</category>
-      <description>SpaceX caught the top stage of its Starship rocket mid-air for the first time, a step toward reusable craft. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
+      <description>SpaceX caught the upper stage of its Starship rocket in mid-air for the first time, a step toward reuse. Source: BBC Science &amp; Environment.</description>
     </item>
   </channel>
 </rss>
