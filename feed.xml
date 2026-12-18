@@ -6,23 +6,103 @@
     <atom:link href="https://dubedit1111.github.io/sunward/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Only good news. Each morning Sunward reads real newsrooms, keeps the stories where something got better, and says why in one line.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:09:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:10:00 GMT</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions</title>
-      <link>https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/</link>
-      <guid isPermaLink="false">sunward-d817455f04</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:18 GMT</pubDate>
-      <category>wildlife</category>
-      <description>The world’s largest wildlife crossing has opened over a 10-lane highway, reconnecting habitat for mountain lions. Evidence: Proven at scale. Source: Good News Network.</description>
+      <title>Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines</title>
+      <link>https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/</link>
+      <guid isPermaLink="false">sunward-c3cd0a9081</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:25 GMT</pubDate>
+      <category>health</category>
+      <description>Child food allergy rates in Australia fell by a third after advice to introduce foods like peanut and egg early. Evidence: Proven at scale. How you can help: Ask a doctor or nurse about introducing common allergy foods to babies early. Source: Good News Network.</description>
     </item>
     <item>
-      <title>US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal</title>
+      <title>Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’</title>
+      <link>https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/</link>
+      <guid isPermaLink="false">sunward-9e9ebdc983</guid>
+      <pubDate>Fri, 18 Dec 2026 14:00:32 GMT</pubDate>
+      <category>wildlife</category>
+      <description>Colombia released 19 adult Orinoco crocodiles into the river, a big step for one of the rarest reptiles. Evidence: Trial or pilot. Source: Good News Network.</description>
+    </item>
+    <item>
+      <title>Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter</title>
+      <link>https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/</link>
+      <guid isPermaLink="false">sunward-da589dd144</guid>
+      <pubDate>Fri, 18 Dec 2026 12:30:50 GMT</pubDate>
+      <category>people</category>
+      <description>A New Jersey pest control firm hangs Christmas lights in winter so its crew keeps earning all year. Source: Good News Network.</description>
+    </item>
+    <item>
+      <title>Volunteer 'goat checkers' wanted in city park</title>
+      <link>https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-51dc4020d1</guid>
+      <pubDate>Fri, 18 Dec 2026 11:27:07 GMT</pubDate>
+      <category>planet</category>
+      <description>A city park is releasing 10 goats to graze its landscape and is asking volunteers to check on them. Evidence: Trial or pilot. How you can help: Look for local conservation volunteering, from grazing checks to tree planting. Source: BBC Science &amp; Environment.</description>
+    </item>
+    <item>
+      <title>Your voice may reveal how fast your brain and body are aging</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261213035442.htm</link>
+      <guid isPermaLink="false">sunward-6c0f5ffbbc</guid>
+      <pubDate>Fri, 18 Dec 2026 10:47:39 GMT</pubDate>
+      <category>health</category>
+      <description>An AI speech test can read signs of brain and body ageing from voice, which may help spot problems early. Evidence: Early research. Source: ScienceDaily.</description>
+    </item>
+    <item>
+      <title>The Traveling Museum of Palestinian Nature</title>
+      <link>https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/</link>
+      <guid isPermaLink="false">sunward-482becc90c</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:27 GMT</pubDate>
+      <category>planet</category>
+      <description>A travelling museum brings the plants and animals of Palestine to villages across the West Bank. Source: Reasons to be Cheerful.</description>
+    </item>
+    <item>
+      <title>Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland</title>
+      <link>https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland</link>
+      <guid isPermaLink="false">sunward-df042003b7</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:03 GMT</pubDate>
+      <category>planet</category>
+      <description>A £40m land gift lets the Scottish Wildlife Trust restore woodland, peat and salmon rivers on four estates. Evidence: Trial or pilot. Source: The Guardian Environment.</description>
+    </item>
+    <item>
+      <title>UK students are pushing fossil fuel recruitment off campus</title>
+      <link>https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/</link>
+      <guid isPermaLink="false">sunward-e1addd07dc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:51 GMT</pubDate>
+      <category>planet</category>
+      <description>Nineteen UK universities have dropped oil and gas recruiters from their careers fairs. Evidence: Now policy. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>One garment, one material: inside a design approach to recyclable clothing</title>
+      <link>https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/</link>
+      <guid isPermaLink="false">sunward-3a5ca251f0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:37 GMT</pubDate>
+      <category>progress</category>
+      <description>Designers are making clothes from a single material so a whole garment can be recycled. Evidence: Trial or pilot. How you can help: Choose single-fibre clothes when you can; they are easier to recycle. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats</title>
+      <link>https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/</link>
+      <guid isPermaLink="false">sunward-5195ddfb47</guid>
+      <pubDate>Thu, 17 Dec 2026 19:30:42 GMT</pubDate>
+      <category>wildlife</category>
+      <description>A new 110,000-acre reserve in Brazil's Pantanal links a wetland corridor home to about 1,000 jaguars. Evidence: Proven at scale. Source: Good News Network.</description>
+    </item>
+    <item>
+      <title>Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day</title>
+      <link>https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/</link>
+      <guid isPermaLink="false">sunward-9151f84b51</guid>
+      <pubDate>Thu, 17 Dec 2026 15:22:24 GMT</pubDate>
+      <category>people</category>
+      <description>Staff at a Pennsylvania nursing home threw a 105-year-old resident a winter prom after a missed birthday. How you can help: Visit or call an older neighbour this week; small celebrations matter. Source: Good News Network.</description>
+    </item>
+    <item>
+      <title>US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal</title>
       <link>https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal</link>
       <guid isPermaLink="false">sunward-983c3c512a</guid>
       <pubDate>Thu, 17 Dec 2026 14:00:41 GMT</pubDate>
       <category>planet</category>
-      <description>The US Forest Service bought 7,539 acres near Lake Tahoe that had been planned for luxury homes. Source: The Guardian Environment.</description>
+      <description>The US Forest Service bought 7,539 acres near Lake Tahoe, keeping it from luxury development. Evidence: Proven at scale. Source: The Guardian Environment.</description>
     </item>
     <item>
       <title>Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out</title>
@@ -30,7 +110,7 @@
       <guid isPermaLink="false">sunward-81f1b2628f</guid>
       <pubDate>Thu, 17 Dec 2026 14:00:31 GMT</pubDate>
       <category>people</category>
-      <description>A new US law shields good-faith donors, so surplus pet food and supplies can reach shelters instead of the bin. Evidence: Now policy. How you can help: Ask your local animal shelter which supplies it needs before throwing out unused pet food. Source: Good News Network.</description>
+      <description>A new US law protects people who donate surplus pet food and supplies to animal shelters. Evidence: Now policy. How you can help: Ask a local animal shelter which supplies it needs before you donate. Source: Good News Network.</description>
     </item>
     <item>
       <title>Delight at first peat bog beaver release</title>
@@ -38,7 +118,7 @@
       <guid isPermaLink="false">sunward-37c6e94a57</guid>
       <pubDate>Thu, 17 Dec 2026 12:38:11 GMT</pubDate>
       <category>wildlife</category>
-      <description>Beavers have been released into an English lowland peat bog for the first time, to help keep it wet. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
+      <description>Beavers have been released at Craddocks Moss, the first lowland raised bog in England to get them. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration</title>
@@ -46,7 +126,7 @@
       <guid isPermaLink="false">sunward-67601ad54f</guid>
       <pubDate>Thu, 17 Dec 2026 12:30:08 GMT</pubDate>
       <category>progress</category>
-      <description>A 17th-century Andean church and its murals have reopened in Bolivia after years of restoration. Source: Good News Network.</description>
+      <description>A 17th-century Bolivian church with Andean-inspired murals has reopened after years of restoration. Source: Good News Network.</description>
     </item>
     <item>
       <title>Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant</title>
@@ -54,7 +134,7 @@
       <guid isPermaLink="false">sunward-4349a8f51f</guid>
       <pubDate>Thu, 17 Dec 2026 12:15:25 GMT</pubDate>
       <category>discovery</category>
-      <description>A newly found Arctic bacterium both eats food and pulls carbon dioxide from the air, unlike most microbes. Source: ScienceDaily.</description>
+      <description>A newly found Arctic bacterium both eats like an animal and draws in carbon dioxide like a plant. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Ancient “penis worms” hold genetic secrets from the dawn of animal life</title>
@@ -62,7 +142,7 @@
       <guid isPermaLink="false">sunward-ae2ead4d76</guid>
       <pubDate>Thu, 17 Dec 2026 11:43:09 GMT</pubDate>
       <category>discovery</category>
-      <description>Well-preserved genomes of ancient marine worms are showing how early animal life evolved. Source: ScienceDaily.</description>
+      <description>Well-preserved genes in ancient marine worms are shedding light on 540 million years of animal evolution. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Astronomers accidentally discover the most chemically pristine galaxy ever seen</title>
@@ -70,15 +150,15 @@
       <guid isPermaLink="false">sunward-256b76e9a4</guid>
       <pubDate>Thu, 17 Dec 2026 08:16:48 GMT</pubDate>
       <category>discovery</category>
-      <description>Astronomers found a galaxy made almost entirely of Big Bang hydrogen and helium, a window on the first stars. Source: ScienceDaily.</description>
+      <description>Astronomers found a galaxy made almost purely of Big Bang hydrogen and helium, a window on the first stars. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength</title>
       <link>https://www.sciencedaily.com/releases/2026/12/261216061907.htm</link>
       <guid isPermaLink="false">sunward-b520a24ca3</guid>
       <pubDate>Thu, 17 Dec 2026 05:50:58 GMT</pubDate>
-      <category>discovery</category>
-      <description>Engineered bacteria can grow a biodegradable material as strong as some metals that could replace plastics. Evidence: Early research. Source: ScienceDaily.</description>
+      <category>progress</category>
+      <description>Engineered bacteria grew a biodegradable, foldable material as strong as some metals. Evidence: Early research. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Lebanon and Sierra Leone show how free care cuts maternal mortality</title>
@@ -86,7 +166,7 @@
       <guid isPermaLink="false">sunward-d577c7533b</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:34 GMT</pubDate>
       <category>health</category>
-      <description>Lebanon and Sierra Leone made childbirth care free and have cut the number of mothers who die giving birth. Evidence: Now policy. Source: The Optimist Daily.</description>
+      <description>Lebanon and Sierra Leone made childbirth free and sharply cut the number of mothers who die. Evidence: Now policy. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>Charting a comeback for one of Scotland's rarest birds</title>
@@ -94,15 +174,7 @@
       <guid isPermaLink="false">sunward-c19e8a4ac5</guid>
       <pubDate>Wed, 16 Dec 2026 16:45:38 GMT</pubDate>
       <category>wildlife</category>
-      <description>Researchers are modelling which conservation steps best help Scotland’s rare capercaillie recover. Evidence: Early research. Source: BBC Science &amp; Environment.</description>
-    </item>
-    <item>
-      <title>Galaxy discovery casts light on how stars form</title>
-      <link>https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">sunward-13a4c8c9ba</guid>
-      <pubDate>Wed, 16 Dec 2026 16:10:04 GMT</pubDate>
-      <category>discovery</category>
-      <description>A newly found galaxy holds gas carrying traces of the universe’s first stellar explosions. Source: BBC Science &amp; Environment.</description>
+      <description>Researchers in Scotland are modelling which conservation steps best help the rare capercaillie recover. Evidence: Early research. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation</title>
@@ -110,15 +182,7 @@
       <guid isPermaLink="false">sunward-da30b620bc</guid>
       <pubDate>Wed, 16 Dec 2026 16:05:41 GMT</pubDate>
       <category>people</category>
-      <description>Food banks across the US are planning more meals and deliveries with their share of a $1 billion gift. How you can help: Volunteer a shift at a local food bank; they need hands as much as food. Source: Good News Network.</description>
-    </item>
-    <item>
-      <title>Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines</title>
-      <link>https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/</link>
-      <guid isPermaLink="false">sunward-c3cd0a9081</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:25 GMT</pubDate>
-      <category>health</category>
-      <description>Childhood food allergies in Australia fell by about a third after advice to introduce peanut and egg early. Evidence: Proven at scale. How you can help: If you have a baby, ask your doctor when to start common allergenic foods such as peanut and egg. Source: Good News Network.</description>
+      <description>Food banks across the US are receiving shares of a $1 billion gift, funding more meals and deliveries. How you can help: Volunteer a shift at a local food bank; winter is often their busiest time. Source: Good News Network.</description>
     </item>
     <item>
       <title>146,000-year-old discovery reveals the hidden genius of ancient humans</title>
@@ -126,7 +190,7 @@
       <guid isPermaLink="false">sunward-416c45f61a</guid>
       <pubDate>Wed, 16 Dec 2026 12:38:32 GMT</pubDate>
       <category>discovery</category>
-      <description>Stone tools from central China show people made advanced tools 146,000 years ago, during an ice age. Source: ScienceDaily.</description>
+      <description>Advanced stone tools from central China show ancient humans were inventive 146,000 years ago. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation</title>
@@ -134,7 +198,7 @@
       <guid isPermaLink="false">sunward-f631e57d0e</guid>
       <pubDate>Wed, 16 Dec 2026 12:30:31 GMT</pubDate>
       <category>wildlife</category>
-      <description>A former outback cattle ranch home to endangered animals is becoming a large wildlife sanctuary. Source: Good News Network.</description>
+      <description>A UK family's donation is turning a former outback ranch full of endangered wildlife into a sanctuary. Evidence: Trial or pilot. Source: Good News Network.</description>
     </item>
     <item>
       <title>NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough</title>
@@ -142,15 +206,15 @@
       <guid isPermaLink="false">sunward-5ce6b624df</guid>
       <pubDate>Wed, 16 Dec 2026 00:19:24 GMT</pubDate>
       <category>discovery</category>
-      <description>The Roman telescope blocked over 99.9999% of a star’s light, a step toward photographing distant planets. Source: ScienceDaily.</description>
+      <description>NASA's Roman telescope blocked over 99.9999% of a star's light, a step toward photographing distant planets. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Europe’s drivers are going electric: EVs beat gas in 12 EU countries</title>
       <link>https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/</link>
       <guid isPermaLink="false">sunward-760dd00179</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:26 GMT</pubDate>
-      <category>planet</category>
-      <description>Electric cars now outsell petrol cars in 12 EU countries, easing drivers’ exposure to oil prices. Evidence: Proven at scale. Source: The Optimist Daily.</description>
+      <category>progress</category>
+      <description>Electric cars now outsell petrol cars in 12 EU countries. Evidence: Proven at scale. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward</title>
@@ -158,7 +222,7 @@
       <guid isPermaLink="false">sunward-a009df6f57</guid>
       <pubDate>Tue, 15 Dec 2026 20:19:17 GMT</pubDate>
       <category>people</category>
-      <description>A 14-year-old cancer survivor used his Make-A-Wish wish to feed and supply over 300 unhoused people. How you can help: Put together a few care kits of socks, snacks and toiletries for people living unhoused near you. Source: Good News Network.</description>
+      <description>A 14-year-old cancer survivor in Georgia used his Make-A-Wish to supply more than 300 people without homes. How you can help: Pack a few care kits of socks and toiletries for a local shelter. Source: Good News Network.</description>
     </item>
     <item>
       <title>Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug</title>
@@ -166,7 +230,15 @@
       <guid isPermaLink="false">sunward-05aa5bbb2a</guid>
       <pubDate>Tue, 15 Dec 2026 19:30:52 GMT</pubDate>
       <category>health</category>
-      <description>Researchers engineered tobacco plants to make the chemo drug taxol, which could make it easier to produce. Evidence: Early research. Source: Good News Network.</description>
+      <description>Copenhagen researchers engineered tobacco plants to make taxol, a key chemotherapy drug. Evidence: Early research. Source: Good News Network.</description>
+    </item>
+    <item>
+      <title>Europe votes to develop independent astronaut programme</title>
+      <link>https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-f47096f70d</guid>
+      <pubDate>Tue, 15 Dec 2026 16:49:01 GMT</pubDate>
+      <category>discovery</category>
+      <description>European ministers voted to plan an independent astronaut programme for Europe. Evidence: Now policy. Source: BBC Science &amp; Environment.</description>
     </item>
     <item>
       <title>Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery</title>
@@ -174,7 +246,7 @@
       <guid isPermaLink="false">sunward-fa3c3944af</guid>
       <pubDate>Tue, 15 Dec 2026 14:30:33 GMT</pubDate>
       <category>discovery</category>
-      <description>Archaeologists found two untouched Mayan tombs that may reshape the history of ties with Teotihuacan. Source: Good News Network.</description>
+      <description>Archaeologists in Guatemala found two untouched Mayan tombs that may reshape the story of ties to Teotihuacan. Source: Good News Network.</description>
     </item>
     <item>
       <title>A scorpion the size of a coffee table roamed Earth before trees existed</title>
@@ -182,7 +254,7 @@
       <guid isPermaLink="false">sunward-78760fa9c9</guid>
       <pubDate>Tue, 15 Dec 2026 12:52:46 GMT</pubDate>
       <category>discovery</category>
-      <description>Scientists confirmed a metre-long scorpion from 415 million years ago, settling a 150-year fossil puzzle. Source: ScienceDaily.</description>
+      <description>Scientists confirmed a metre-long scorpion from 415 million years ago as the largest ever found. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive</title>
@@ -190,7 +262,7 @@
       <guid isPermaLink="false">sunward-8d38e87cd4</guid>
       <pubDate>Tue, 15 Dec 2026 12:38:42 GMT</pubDate>
       <category>wildlife</category>
-      <description>A mother dingo drew a driver’s attention to her buried pup, and together they got it out alive. Source: Good News Network.</description>
+      <description>A dingo in the Australian desert led a driver to her buried pup, and he dug it out alive. Source: Good News Network.</description>
     </item>
     <item>
       <title>Earth’s oldest crystals are rewriting our planet’s origin story</title>
@@ -198,7 +270,7 @@
       <guid isPermaLink="false">sunward-d5e370baf8</guid>
       <pubDate>Tue, 15 Dec 2026 12:37:07 GMT</pubDate>
       <category>discovery</category>
-      <description>Ancient crystals suggest Earth began forming continents more than 4 billion years ago. Source: ScienceDaily.</description>
+      <description>Crystals from Western Australia suggest continents were forming more than 4 billion years ago. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>This bizarre snail has been rocking the same hairdo for 99 million years</title>
@@ -206,15 +278,7 @@
       <guid isPermaLink="false">sunward-ceb8840a21</guid>
       <pubDate>Tue, 15 Dec 2026 12:27:29 GMT</pubDate>
       <category>discovery</category>
-      <description>A hairy-shelled snail preserved in 99-million-year-old amber has been described as a new species. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>First area opens in nature reserve expansion project</title>
-      <link>https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">sunward-57eec9c2fb</guid>
-      <pubDate>Tue, 15 Dec 2026 06:11:26 GMT</pubDate>
-      <category>planet</category>
-      <description>A growing Cambridgeshire nature reserve has opened new paths, bird hides and viewpoints to visitors. How you can help: Visit a local nature reserve this winter and keep to the marked paths. Source: BBC Science &amp; Environment.</description>
+      <description>A hairy snail preserved in 99-million-year-old amber has been named after Prodigy singer Keith Flint. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life</title>
@@ -222,7 +286,7 @@
       <guid isPermaLink="false">sunward-9fba0a342f</guid>
       <pubDate>Tue, 15 Dec 2026 03:49:38 GMT</pubDate>
       <category>discovery</category>
-      <description>An amoeba from California hot springs thrives at 145°F, hotter than complex cells were thought to survive. Source: ScienceDaily.</description>
+      <description>An amoeba from California hot springs thrives at 145°F, hotter than thought possible for complex cells. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>The Maldives just confirmed one of only six known manta ray nurseries</title>
@@ -230,7 +294,15 @@
       <guid isPermaLink="false">sunward-82a13d81fe</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:09 GMT</pubDate>
       <category>wildlife</category>
-      <description>Researchers confirmed a Maldives lagoon as one of only six known nurseries for young reef manta rays. Source: The Optimist Daily.</description>
+      <description>A lagoon in the Maldives is confirmed as a reef manta nursery, one of only six known worldwide. Source: The Optimist Daily.</description>
+    </item>
+    <item>
+      <title>Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)</title>
+      <link>https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/</link>
+      <guid isPermaLink="false">sunward-10745d13ef</guid>
+      <pubDate>Mon, 14 Dec 2026 22:58:44 GMT</pubDate>
+      <category>people</category>
+      <description>A Tennessee mother's small act of kindness was repaid with a car, a year of rent and cash. How you can help: Do one small, unasked kindness for a stranger this week. Source: Good News Network.</description>
     </item>
     <item>
       <title>Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve</title>
@@ -238,23 +310,7 @@
       <guid isPermaLink="false">sunward-b104af1f2a</guid>
       <pubDate>Mon, 14 Dec 2026 17:02:06 GMT</pubDate>
       <category>planet</category>
-      <description>A ridge above Hanalei Bay once slated for a resort is now a permanent preserve with an old fishpond and waterbirds. Source: Good News Network.</description>
-    </item>
-    <item>
-      <title>Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)</title>
-      <link>https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/</link>
-      <guid isPermaLink="false">sunward-55adfbda63</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:04 GMT</pubDate>
-      <category>people</category>
-      <description>A snowplow driver cleared 50 miles of road through a storm so an ambulance carrying a newborn could get through. How you can help: Pull over and give ambulances a clear road, especially in snow and ice. Source: Good News Network.</description>
-    </item>
-    <item>
-      <title>Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’</title>
-      <link>https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/</link>
-      <guid isPermaLink="false">sunward-e5b5fc88cf</guid>
-      <pubDate>Mon, 14 Dec 2026 13:40:55 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Koala numbers have grown again in a Brisbane reserve after a university programme made the habitat safe. Evidence: Trial or pilot. Source: Good News Network.</description>
+      <description>A ridge above Hanalei Bay once planned for a resort is now a permanent preserve with an old Hawaiian fishpond. Evidence: Proven at scale. Source: Good News Network.</description>
     </item>
     <item>
       <title>45,000-year-old bones reveal we may have had ancient human diets all wrong</title>
@@ -262,7 +318,7 @@
       <guid isPermaLink="false">sunward-c0cddf7e69</guid>
       <pubDate>Mon, 14 Dec 2026 10:57:00 GMT</pubDate>
       <category>discovery</category>
-      <description>Bones show early Australians hunted a wide range of animals with deep knowledge of their land. Source: ScienceDaily.</description>
+      <description>Bones show early Australians hunted a wide range of animals 45,000 years ago using deep ecological skill. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Why Teachers Are Bringing Food Into Classrooms</title>
@@ -270,7 +326,7 @@
       <guid isPermaLink="false">sunward-d474ffee61</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:38 GMT</pubDate>
       <category>health</category>
-      <description>Teachers are cooking in class so students try new healthy foods, and some are finding they like them. Evidence: Trial or pilot. How you can help: Cook one new vegetable dish with a young person in your life this week. Source: Reasons to be Cheerful.</description>
+      <description>Teachers in Chicago are cooking with students so they try and enjoy healthier foods. Evidence: Trial or pilot. How you can help: Cook one new vegetable dish with a child this week. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Australia passes a sweeping online safety law</title>
@@ -278,15 +334,7 @@
       <guid isPermaLink="false">sunward-a82a86e5b2</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:32 GMT</pubDate>
       <category>progress</category>
-      <description>Australia passed a law making platforms, not users, responsible for keeping people safe online. Evidence: Now policy. Source: The Optimist Daily.</description>
-    </item>
-    <item>
-      <title>She Planted a Front-Yard Garden and Ended Up Growing a Community</title>
-      <link>https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/</link>
-      <guid isPermaLink="false">sunward-a06e1e30f3</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:08 GMT</pubDate>
-      <category>people</category>
-      <description>A front-yard flower garden in Grand Rapids turned passing strangers into neighbours who stop and talk. How you can help: Plant something where passers-by can see it, and say hello to the people who stop. Source: Good News Network.</description>
+      <description>Australia passed a law making tech platforms responsible for keeping users safe online. Evidence: Now policy. Source: The Optimist Daily.</description>
     </item>
     <item>
       <title>Global fossil fuel emissions are finally falling, but there’s a catch</title>
@@ -294,7 +342,7 @@
       <guid isPermaLink="false">sunward-32cac11c6c</guid>
       <pubDate>Sun, 13 Dec 2026 13:10:55 GMT</pubDate>
       <category>planet</category>
-      <description>Fossil fuel emissions are expected to fall worldwide in 2026, though land clearing still pushes the total up. How you can help: Choose one switch this year, such as a heat pump or rooftop solar, if it fits your budget. Source: ScienceDaily.</description>
+      <description>Global fossil fuel emissions are set to fall in 2026 as clean energy spreads quickly. How you can help: Swap one regular car trip a week for walking, cycling or transit. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>Astronomers discover a record-breaking pair of supermassive black holes</title>
@@ -302,23 +350,7 @@
       <guid isPermaLink="false">sunward-37ea5d43a8</guid>
       <pubDate>Sun, 13 Dec 2026 12:14:08 GMT</pubDate>
       <category>discovery</category>
-      <description>Astronomers found the closest pair of supermassive black holes yet seen from the early universe. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>Creatine may help build muscle and strength even without exercise</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261212222006.htm</link>
-      <guid isPermaLink="false">sunward-aca02b2cd9</guid>
-      <pubDate>Sun, 13 Dec 2026 05:47:39 GMT</pubDate>
-      <category>health</category>
-      <description>In a 12-week study, creatine helped middle-aged adults gain lean tissue and strength. Evidence: Trial or pilot. Source: ScienceDaily.</description>
-    </item>
-    <item>
-      <title>Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers</title>
-      <link>https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/</link>
-      <guid isPermaLink="false">sunward-26dfaa47fb</guid>
-      <pubDate>Sat, 12 Dec 2026 19:00:25 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Fish numbers and the range of species in England’s rivers have both grown over the past two decades. Evidence: Proven at scale. How you can help: Keep fats, wipes and chemicals out of drains; what goes down them ends up in rivers. Source: Good News Network.</description>
+      <description>Astronomers found the closest pair of supermassive black holes yet seen in the early universe. Source: ScienceDaily.</description>
     </item>
     <item>
       <title>How Himalayan Homes Stay Toasty Without Heaters</title>
@@ -326,15 +358,7 @@
       <guid isPermaLink="false">sunward-07ef0825c4</guid>
       <pubDate>Fri, 11 Dec 2026 08:00:28 GMT</pubDate>
       <category>planet</category>
-      <description>Homes in Ladakh use sun-facing walls and old building methods to stay warm without heaters or smoky fires. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
-    </item>
-    <item>
-      <title>470 votes to zero: Mexico passes its first national animal welfare law</title>
-      <link>https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/</link>
-      <guid isPermaLink="false">sunward-5f6cd670e2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:39 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Mexico passed its first national animal welfare law with no votes against it in the lower house. Evidence: Now policy. Source: The Optimist Daily.</description>
+      <description>Passive solar homes in Ladakh stay warm through freezing winters without heaters or smoky fires. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>Montana’s Speedy New Path to In-Demand Jobs</title>
@@ -342,7 +366,7 @@
       <guid isPermaLink="false">sunward-11d6693b1a</guid>
       <pubDate>Thu, 10 Dec 2026 15:53:44 GMT</pubDate>
       <category>progress</category>
-      <description>Montana’s short training routes are getting adults into in-demand jobs within months instead of years. Evidence: Trial or pilot. Source: Reasons to be Cheerful.</description>
+      <description>Montana's short job-training programs are moving people like a former stay-at-home mom into in-demand work. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
       <title>‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic</title>
@@ -350,7 +374,7 @@
       <guid isPermaLink="false">sunward-beae34792b</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:18 GMT</pubDate>
       <category>planet</category>
-      <description>One man spent seven years walking Portugal’s coast, picking up plastic and recording what he found. How you can help: Pick up a handful of litter on your next walk by the water. Source: The Guardian Environment.</description>
+      <description>One man spent seven years walking Portugal's coast and collecting plastic to raise ocean awareness. How you can help: Take a bag on your next beach or river walk and pick up what you find. Source: The Guardian Environment.</description>
     </item>
     <item>
       <title>Uzbekistan Is Writing a New Chapter for Young Readers</title>
@@ -358,15 +382,15 @@
       <guid isPermaLink="false">sunward-c8d750af14</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:40 GMT</pubDate>
       <category>people</category>
-      <description>Young volunteers in Uzbekistan are translating important books so students can read them in Uzbek. How you can help: Donate a good book you have finished to a school or local library. Source: Reasons to be Cheerful.</description>
+      <description>Young people in Uzbekistan are translating major books so students can read them in Uzbek. How you can help: Give books you have finished to a school or local library. Source: Reasons to be Cheerful.</description>
     </item>
     <item>
-      <title>How Seahorses Came Home to the Gulf of Naples</title>
-      <link>https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/</link>
-      <guid isPermaLink="false">sunward-5e8b62c29a</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:37 GMT</pubDate>
-      <category>wildlife</category>
-      <description>Seahorses have returned to a marine protected area in the Gulf of Naples where divers had not seen them in years. Evidence: Proven at scale. Source: Reasons to be Cheerful.</description>
+      <title>SpaceX successfully catches top of huge Starship rocket for first time</title>
+      <link>https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">sunward-713a48e07b</guid>
+      <pubDate>Sat, 14 Nov 2026 22:15:52 GMT</pubDate>
+      <category>progress</category>
+      <description>SpaceX caught the top stage of its Starship rocket in mid-air for the first time, a step toward reuse. Evidence: Trial or pilot. Source: BBC Science &amp; Environment.</description>
     </item>
   </channel>
 </rss>
